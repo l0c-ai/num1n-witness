@@ -1,0 +1,59 @@
+{
+  "body": {
+    "at": "2026-11-30T01:14:05.184207+00:00",
+    "made_at": "2026-11-30T01:16:05.200599+00:00",
+    "num1n_checkpoint": 1,
+    "prev": "d85901e59031883d9ca485fda3ea37e0d5cc39519169777da9b186245515b9fa",
+    "seq": 43,
+    "tables": {
+      "contemplations": {
+        "count": 17,
+        "root": "e714304293304eb5bdebddd239743abdc1761f5a95f29790f59c6fd06e0be7e4"
+      },
+      "draws": {
+        "count": 17,
+        "root": "45eca000a08f3c4e254c4ad7dac768dcaf2a6e7120c3efa65964d90290a0f959"
+      },
+      "drift_judgments": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "journal_entries": {
+        "count": 40,
+        "root": "2f3aa6a9e360af021c7a01ea412513bee08b336a40eeff868ded4114d5c7ed1d"
+      },
+      "model_calls": {
+        "count": 417,
+        "root": "e3735823e800d56bbbad5bdc40ca8b87f3457f9dca071b5c4626ec69f696dcc4"
+      },
+      "peer_messages": {
+        "count": 8,
+        "root": "8f8d2bf4ddcfa1a134e3c6d32966bf93eeaf8984ee7e1c74e8a9f227822229d4"
+      },
+      "positions": {
+        "count": 6,
+        "root": "84eaf3bbf6d537681b9281084e98c199fd59bb87a61ef1de132a14c80a2baa5a"
+      },
+      "revisions": {
+        "count": 21,
+        "root": "6d9e879086c862dadd59b1edca2a95dc4af11a808a8b73cc508f0c383c6795e3"
+      },
+      "runs": {
+        "count": 23,
+        "root": "83b560af0923e5cbf73eec182166ad56555965915ff679ae9e561edeb84742ea"
+      },
+      "sources": {
+        "count": 56,
+        "root": "347fabc6c5d7e1c4cc2a34a2d882a9626c76debc03b374c103936c91676715f2"
+      },
+      "utterances": {
+        "count": 386,
+        "root": "90a9b16a473ff6d8ba0420ff33a1b7ac00db6ef2881a3a71f001618b7c08187d"
+      }
+    },
+    "verify_ok": true
+  },
+  "hash": "2a076fd53274ae2e60513783f5d21e394b1840f50ee2df8be3ee76baea791264",
+  "key": "OiSAMe+zeM4rCyXsFledDo6ach3EdxeciaY/65Gfl5Q=",
+  "signature": "zUkQfso6lB2A4g6PQ3xCUvPCUgbJ7B/HmdShJR6qtTq+PFooKMrUX8NO6aqXei93sg3uP6TkU83jUvOtNO+iBg=="
+}
