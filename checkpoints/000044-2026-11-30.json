@@ -1,0 +1,59 @@
+{
+  "body": {
+    "at": "2026-11-30T06:09:32.765217+00:00",
+    "made_at": "2026-11-30T06:11:32.814989+00:00",
+    "num1n_checkpoint": 1,
+    "prev": "2a076fd53274ae2e60513783f5d21e394b1840f50ee2df8be3ee76baea791264",
+    "seq": 44,
+    "tables": {
+      "contemplations": {
+        "count": 18,
+        "root": "dec45157d924023d0505d1061da5e9f57a6c3a6be7bc8be6d70a720c755388dd"
+      },
+      "draws": {
+        "count": 18,
+        "root": "b676f610c61cc6cc051640c0734b0b76173562626c846dc8f498114168f2f07d"
+      },
+      "drift_judgments": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "journal_entries": {
+        "count": 42,
+        "root": "79623f6b99353a49e86a530bd3e16836f7a3feae0267d726dd25b2435143461b"
+      },
+      "model_calls": {
+        "count": 426,
+        "root": "c07e3a7b60b7b939eef47b48aeffc9e4a3927c447970eef41e7a616e253e461e"
+      },
+      "peer_messages": {
+        "count": 8,
+        "root": "8f8d2bf4ddcfa1a134e3c6d32966bf93eeaf8984ee7e1c74e8a9f227822229d4"
+      },
+      "positions": {
+        "count": 6,
+        "root": "84eaf3bbf6d537681b9281084e98c199fd59bb87a61ef1de132a14c80a2baa5a"
+      },
+      "revisions": {
+        "count": 22,
+        "root": "d9fe93f78acdb22f3e73481fdc14a1b05ed32401bd06d50cd969e4c20e9880da"
+      },
+      "runs": {
+        "count": 24,
+        "root": "8606e7924041e6d4bf240bd4f941096d85e5c1e9ac1a7aa38011d258b5f465f3"
+      },
+      "sources": {
+        "count": 56,
+        "root": "347fabc6c5d7e1c4cc2a34a2d882a9626c76debc03b374c103936c91676715f2"
+      },
+      "utterances": {
+        "count": 386,
+        "root": "90a9b16a473ff6d8ba0420ff33a1b7ac00db6ef2881a3a71f001618b7c08187d"
+      }
+    },
+    "verify_ok": true
+  },
+  "hash": "7d3da5cab3f4369a1d055e17a06ae8ebed2849482b7b35d1b9ab7b077339bafa",
+  "key": "OiSAMe+zeM4rCyXsFledDo6ach3EdxeciaY/65Gfl5Q=",
+  "signature": "2PiduzYQ/B+N+YM5Fr1bFwVWWEBSg3njMrNPmgvpVi2hRXgR8/VKNAIn95D/IfL7MCzFwQc/EMUVlMdQkaWQCQ=="
+}
