@@ -1,0 +1,59 @@
+{
+  "body": {
+    "at": "2026-12-02T11:21:16.424346+00:00",
+    "made_at": "2026-12-02T11:23:16.490944+00:00",
+    "num1n_checkpoint": 1,
+    "prev": "528026972e9367201dffa9470b24d30ddb7cc1bcf8d02adc4a87d5b0aee1ea64",
+    "seq": 49,
+    "tables": {
+      "contemplations": {
+        "count": 20,
+        "root": "30914a2b969d268060d071a552e389db32a6f3d10b34e82e8c0c3aa054daa836"
+      },
+      "draws": {
+        "count": 20,
+        "root": "68d4ce42c6c872160cbb28d1d2ec2615c472c4ce64c49c1b839c87ed72d3b136"
+      },
+      "drift_judgments": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "journal_entries": {
+        "count": 46,
+        "root": "49db1b54ee3caaae364c684f525837eced283855b52cbf85fe261b1c31e7c0ad"
+      },
+      "model_calls": {
+        "count": 452,
+        "root": "d028c410954ef21c45155c5ad24e68c5b601652529b00519c1a9f28b366aad32"
+      },
+      "peer_messages": {
+        "count": 8,
+        "root": "8f8d2bf4ddcfa1a134e3c6d32966bf93eeaf8984ee7e1c74e8a9f227822229d4"
+      },
+      "positions": {
+        "count": 6,
+        "root": "84eaf3bbf6d537681b9281084e98c199fd59bb87a61ef1de132a14c80a2baa5a"
+      },
+      "revisions": {
+        "count": 24,
+        "root": "37a794a18a964cb44940b03ae4b5674a5db3916520c0bdeb80964e73f307991d"
+      },
+      "runs": {
+        "count": 26,
+        "root": "ef625311ced7fbc18a958478a8d0317e1db2eac90dc2fb458b63324da8249350"
+      },
+      "sources": {
+        "count": 56,
+        "root": "347fabc6c5d7e1c4cc2a34a2d882a9626c76debc03b374c103936c91676715f2"
+      },
+      "utterances": {
+        "count": 391,
+        "root": "4a5b65a74acc7fe9cb3beff2b65662582a09899ffd4ec942d5867bf6a07ce7a7"
+      }
+    },
+    "verify_ok": true
+  },
+  "hash": "de89fa0057cba7e7a4581360bf9b17c765d95ffd325542b55ae417d366993f94",
+  "key": "OiSAMe+zeM4rCyXsFledDo6ach3EdxeciaY/65Gfl5Q=",
+  "signature": "yAmtJKToN5bo9eHWvpgYMOU/8w2Nztjpzj0zjC95rACZ0MyZmpuBB8z1ZEvq5/cwb0rcI034g6Qqt4mojGA+Dw=="
+}
