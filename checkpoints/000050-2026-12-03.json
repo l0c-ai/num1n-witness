@@ -1,0 +1,59 @@
+{
+  "body": {
+    "at": "2026-12-03T06:04:14.798190+00:00",
+    "made_at": "2026-12-03T06:06:14.859937+00:00",
+    "num1n_checkpoint": 1,
+    "prev": "de89fa0057cba7e7a4581360bf9b17c765d95ffd325542b55ae417d366993f94",
+    "seq": 50,
+    "tables": {
+      "contemplations": {
+        "count": 21,
+        "root": "2f72053481c6286c4b9c69b361b87bc347114a60b2f226f9c13af9b95a1a45dc"
+      },
+      "draws": {
+        "count": 21,
+        "root": "3f4840758098ad77fb17d17bb6250c0abbeacac49996b567f7b313ccb7e6f87b"
+      },
+      "drift_judgments": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "journal_entries": {
+        "count": 48,
+        "root": "9be81eccbd24bf56f6b256a45bdf9d2c08d2be7c7be0924886e7b2f32a3cb643"
+      },
+      "model_calls": {
+        "count": 461,
+        "root": "e3afcbc2cc5bb971edb296c5d8589b370fd97aa8d4199033570039b067dedd1b"
+      },
+      "peer_messages": {
+        "count": 8,
+        "root": "8f8d2bf4ddcfa1a134e3c6d32966bf93eeaf8984ee7e1c74e8a9f227822229d4"
+      },
+      "positions": {
+        "count": 6,
+        "root": "84eaf3bbf6d537681b9281084e98c199fd59bb87a61ef1de132a14c80a2baa5a"
+      },
+      "revisions": {
+        "count": 25,
+        "root": "87b1d1232cc611c143c12fb312f1fcf05a50a97d7f5828225e921d83d79f0b5a"
+      },
+      "runs": {
+        "count": 27,
+        "root": "879e4f7c445d1035977ea48a55c218fa55ad0c8c3a0e1c5ba66a09c59fc8f44e"
+      },
+      "sources": {
+        "count": 56,
+        "root": "347fabc6c5d7e1c4cc2a34a2d882a9626c76debc03b374c103936c91676715f2"
+      },
+      "utterances": {
+        "count": 391,
+        "root": "4a5b65a74acc7fe9cb3beff2b65662582a09899ffd4ec942d5867bf6a07ce7a7"
+      }
+    },
+    "verify_ok": true
+  },
+  "hash": "b1b7b382b9d4a5c3f4964cc388fde74c79c3c2ad4141d14d33630f09a9a377c3",
+  "key": "OiSAMe+zeM4rCyXsFledDo6ach3EdxeciaY/65Gfl5Q=",
+  "signature": "KIkJG8A2ZehwE27NKGErTUHqTZIyMp6nlfgLLH/3u0GU/DwDzYTDhEA+rnlZ/t+7ofqu9BVjHwSENfHVHwsSAA=="
+}
