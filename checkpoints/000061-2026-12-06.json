@@ -1,0 +1,63 @@
+{
+  "body": {
+    "at": "2026-12-06T05:58:47.556842+00:00",
+    "made_at": "2026-12-06T06:00:47.588054+00:00",
+    "num1n_checkpoint": 1,
+    "prev": "8f9d38ee68c0994b84cd88981ea3366e10561c5e3b64752435d3ec3b4f8cac42",
+    "seq": 61,
+    "tables": {
+      "contemplations": {
+        "count": 24,
+        "root": "e1a9a4b42f6159fc15c882d84d9080a0511782f5210514922bc5ec547192e55e"
+      },
+      "draws": {
+        "count": 24,
+        "root": "80727ce77a4c232f42e0bd71724489c83c37982943104078acf6a8de2fbfc5bb"
+      },
+      "drift_judgments": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "images": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "journal_entries": {
+        "count": 54,
+        "root": "0ecba589d0126beebc0da7b765bf462349659e94c26eab97f10f1af552106def"
+      },
+      "model_calls": {
+        "count": 551,
+        "root": "8b9ca3ecc414194c602d4d6dc60883a8f65f7377923e26ed321974251695ea0e"
+      },
+      "peer_messages": {
+        "count": 8,
+        "root": "8f8d2bf4ddcfa1a134e3c6d32966bf93eeaf8984ee7e1c74e8a9f227822229d4"
+      },
+      "positions": {
+        "count": 6,
+        "root": "84eaf3bbf6d537681b9281084e98c199fd59bb87a61ef1de132a14c80a2baa5a"
+      },
+      "revisions": {
+        "count": 28,
+        "root": "de8a24da68923e7c1e343b9e0ad372eb3e42a2c4c410a0b3ebbb89621e84bff3"
+      },
+      "runs": {
+        "count": 30,
+        "root": "135cb42ff9277da82bc522c6e8e1323d79a526905aa1d18f802df5aa100fa3c1"
+      },
+      "sources": {
+        "count": 56,
+        "root": "347fabc6c5d7e1c4cc2a34a2d882a9626c76debc03b374c103936c91676715f2"
+      },
+      "utterances": {
+        "count": 533,
+        "root": "181c027f4106b081834b4f88d6265b82d4dc6a573ae04dec843d5c2ab125b4f6"
+      }
+    },
+    "verify_ok": true
+  },
+  "hash": "c4107d3324acd9c99e5dcb0f52cd0d30dfeff9c496566ee40e9f609434423536",
+  "key": "OiSAMe+zeM4rCyXsFledDo6ach3EdxeciaY/65Gfl5Q=",
+  "signature": "yYLtReEp22vegpgopRLyamPbikhGafR4n0rmBzWLR4J5jji2k+afPRIvIIbThbUQyBMvLxv5ucnUpVKsxNDtBA=="
+}
