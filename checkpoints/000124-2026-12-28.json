@@ -1,0 +1,103 @@
+{
+  "body": {
+    "at": "2026-12-28T01:05:13.501479+00:00",
+    "made_at": "2026-12-28T01:07:13.590007+00:00",
+    "num1n_checkpoint": 1,
+    "prev": "9b6b43552fd9a507bfd5576c4fd0e52bf72201d0c086094cc79ae552a3ea75d6",
+    "seq": 124,
+    "tables": {
+      "contemplations": {
+        "count": 45,
+        "root": "6fb313383177ba10bbfac1fe99d4171f9b4bbd94e9450cc72606f8966862d8af"
+      },
+      "conversation_summaries": {
+        "count": 38,
+        "root": "b73129db5a69c0350f30b7e9781c41069588d59cd2f19209a8f78c48a47e5955"
+      },
+      "draws": {
+        "count": 45,
+        "root": "3536c50d565946cf369a06333250a9397fb53bc697927375cd50c64821391800"
+      },
+      "drift_judgments": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "images": {
+        "count": 7,
+        "root": "b42e844dac4a23369a4ac3942e73f1a8d1c7bc3f94e45195b40cd359d5b10809"
+      },
+      "journal_entries": {
+        "count": 99,
+        "root": "8ac4da32b9f9a522eee9be2cd1fbc5ae628432256305342c665f4c2463e389c5"
+      },
+      "message_deliveries": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "messages_to_ano": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "model_calls": {
+        "count": 1023,
+        "root": "7144c29c23aa02596af4a9d6391e5f4f2cae90622fa17afb82c726b15d6fdf46"
+      },
+      "notify_switches": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "peer_messages": {
+        "count": 10,
+        "root": "dcd59fb2cbacae747be15cdcc96e3264236b40ab904d691b67da1a966c25aa6c"
+      },
+      "positions": {
+        "count": 11,
+        "root": "8c469e8e0354b5f320ef4f6d3e52e7c03e6adf472bb6cddce4d553502a0f3a45"
+      },
+      "puzzle_events": {
+        "count": 44,
+        "root": "fa5c912069e84e5a0ca7f29f20719b28b6507c62103b6e5dbe23bc55b769f1fe"
+      },
+      "readings": {
+        "count": 8,
+        "root": "2ce4996bcb92fc76eda3be8c9365d226131d874a5f0ce3ffb4a29c24a3fb9d1f"
+      },
+      "record_checks": {
+        "count": 8,
+        "root": "cae0fa675cfd4025fa1c6d0e055c19611e77fc3685bb4bc3640a20c50fe7c08d"
+      },
+      "revisions": {
+        "count": 45,
+        "root": "fe60b31d17843eada1c390a4108fb8038700b769e7fcc4fa1dcaaed12a422b22"
+      },
+      "runs": {
+        "count": 51,
+        "root": "c4f9e4ba8025214ea1905635ca90e0cc09d82329db17ed8ca51773564757fe39"
+      },
+      "source_request_outcomes": {
+        "count": 4,
+        "root": "903875a65d35922716418e557fd4e0858700aad32cc3fc39365ffa4627914796"
+      },
+      "source_requests": {
+        "count": 4,
+        "root": "06a88e6a6399e1b16711a5bf67f4750207c3ce0e826771118dd57052324be641"
+      },
+      "source_withdrawals": {
+        "count": 0,
+        "root": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "sources": {
+        "count": 99,
+        "root": "d7ea9eba3298188228f68f0a8e0fbce0bc6191905f453dcc1a9509756c668989"
+      },
+      "utterances": {
+        "count": 979,
+        "root": "5c826b14537b8e5661f42c65f81a4b49112e59c46145af08529ce059d51274b8"
+      }
+    },
+    "verify_ok": true
+  },
+  "hash": "f9ee6c9b04727255e16155d310301b4f556f423e9a27619215a4f65db670eefd",
+  "key": "OiSAMe+zeM4rCyXsFledDo6ach3EdxeciaY/65Gfl5Q=",
+  "signature": "I3AtXCnu/kQ8qXR1VB5z0unAvhyeFI+ZoJtLt2gmA08my4X1bKHKfApZ8opXrpxpAa3cdh3sYMFUIdHgkj8UDg=="
+}
